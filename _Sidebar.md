@@ -2,6 +2,6 @@
 
 [[00 ED Worksheet]]
 
-[[01 Team Information]]
+[[Team Information]]
 
-[[02 Pertinental activity]]
+[[Pertinental activity]]
