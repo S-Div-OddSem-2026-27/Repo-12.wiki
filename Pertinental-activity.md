@@ -19,3 +19,27 @@ To address the need for an automated 2D Rangoli drawing device under ₹5,000, e
 2) offer pressure extrusion but are restricted to liquid pastes and cost over ₹30,000; manual stencils and rollers 
 3) handle powder effectively but lack computer automation; and open-source DIY granular plotters 
 4)combine Cartesian gantries with Archimedean auger screws and servo shutter gates, directly inspiring Team 12's low-cost Rangoli bot design.
+### Cost Estimation Analysis
+
+Below is the itemized Bill of Materials (BOM) cost breakdown for the Team 12 CNC Rangoli Maker prototype:
+
+#### Table 2: Bill of Materials & Cost Estimation
+
+| Sl. No. | Component / Sub-System | Qty | Unit Price (INR) | Total Cost (INR) |
+| :---: | :--- | :---: | :---: | :---: |
+| 1 | Arduino UNO R3 | 1 | ₹450 | ₹450 |
+| 2 | CNC Shield V3 + A4988 Drivers | 1 set | ₹380 | ₹380 |
+| 3 | NEMA 17 Stepper Motors | 2 | ₹850 | ₹1,700 |
+| 4 | GT2 Belt & Pulley Kit (2m) | 1 set | ₹250 | ₹250 |
+| 5 | Linear Rails / Shafts (300mm) | 4 | ₹220 | ₹880 |
+| 6 | 2020 Aluminum Extrusion | 2m | ₹350 | ₹350 |
+| 7 | SG90 Micro Servo | 1 | ₹120 | ₹120 |
+| 8 | Vibrating DC Motor Unit | 1 | ₹60 | ₹60 |
+| 9 | 3D Printed Hopper & Auger | 1 set | ₹350 | ₹350 |
+| 10 | 12V 5A DC Power Adapter | 1 | ₹400 | ₹400 |
+| **Total** | **Estimated Build Cost** | -- | -- | **₹4,940** |
+
+#### Financial Evaluation
+* **Calculated Cost:** ₹4,940  
+* **Target Constraint:** < ₹5,000  
+* **Status:** **COMPLIANT** (₹60 contingency buffer remaining)
