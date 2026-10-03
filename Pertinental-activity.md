@@ -14,4 +14,8 @@
 | 10 | **Dispenser Nozzle (2–4 mm)** | Directs powder outlet to form 2–4 mm lines. | Houses micro servo shutter gate hinge. | [Instructables Precision Nozzle Design](https://www.instructables.com/Precision-Granular-Dispenser/) |
 
 The available direct solutions for the Rangoli Bot are
-To address the need for an automated 2D Rangoli drawing device under ₹5,000, existing market solutions were evaluated: commercial Cartesian XY pen plotters [1] provide precise coordinate control but cannot handle dry powders; food 3D printers [2] offer pressure extrusion but are restricted to liquid pastes and cost over ₹30,000; manual stencils and rollers [3] handle powder effectively but lack computer automation; and open-source DIY granular plotters [4] combine Cartesian gantries with Archimedean auger screws and servo shutter gates, directly inspiring Team 12's low-cost Rangoli bot design.
+To address the need for an automated 2D Rangoli drawing device under ₹5,000, existing market solutions were evaluated: commercial Cartesian XY pen plotters 
+1) provide precise coordinate control but cannot handle dry powders; food 3D printers
+2) offer pressure extrusion but are restricted to liquid pastes and cost over ₹30,000; manual stencils and rollers 
+3) handle powder effectively but lack computer automation; and open-source DIY granular plotters 
+4)combine Cartesian gantries with Archimedean auger screws and servo shutter gates, directly inspiring Team 12's low-cost Rangoli bot design.
