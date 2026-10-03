@@ -1,4 +1,4 @@
-| SL.NO | Name           | Roll NO.  | EMAIL ID     | Phone NO.  |
+| SL.NO | Name           | Roll NO.  | USN NO.  | Phone NO.  |
 |:-----:|------------------ |:---------:|--------------|------------|
 | 1     | Neha Nittali      | 1920      | 01FE26BEC337 | 7676987951 |
 | 2     |Deepak Badiger     | 1946      | 01FE26BEC417 | 8660498506 |
