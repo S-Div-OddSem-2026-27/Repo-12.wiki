@@ -16,14 +16,14 @@
 The available direct solutions for the Rangoli Bot are
 To address the need for an automated 2D Rangoli drawing device under ₹5,000, existing market solutions were evaluated: commercial Cartesian XY pen plotters [1] provide precise coordinate control but cannot handle dry powders; food 3D printers [2] offer pressure extrusion but are restricted to liquid pastes and cost over ₹30,000; manual stencils and rollers [3] handle powder effectively but lack computer automation; and open-source DIY granular plotters [4] combine Cartesian gantries with Archimedean auger screws and servo shutter gates, directly inspiring Team 12's low-cost Rangoli bot design.
 
-![Commercial XY Pen Plotter](https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/CNC_Router_In_Motion.jpg/640px-CNC_Router_In_Motion.jpg)  
-*Fig. 1 Commercial Cartesian XY Pen Plotter mechanism [1].*
+![Commercial XY Pen Plotter]![alt](https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/CNC_Router_In_Motion.jpg/640px-CNC_Router_In_Motion.jpg)
 
-![Food 3D Printer](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/3D_printer_in_action.jpg/640px-3D_printer_in_action.jpg)  
+
+![Food 3D Printer]![alt](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/3D_printer_in_action.jpg/640px-3D_printer_in_action.jpg)  
 *Fig. 2 Automated food 3D printer with liquid paste dispenser [2].*
 
-![Traditional Rangoli Powder Stencil](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Rangoli_powders_India.jpg/640px-Rangoli_powders_India.jpg)  
+![Traditional Rangoli Powder Stencil]![alt](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Rangoli_powders_India.jpg/640px-Rangoli_powders_India.jpg)  
 *Fig. 3 Traditional manual Rangoli powder stencil roller [3].*
 
-![DIY Granular Powder Dispenser](WhatsApp_Image_2026-10-02_at_7.43.52_PM.jpeg)  
+![DIY Granular Powder Dispenser]![alt](WhatsApp_Image_2026-10-02_at_7.43.52_PM.jpeg)  
 *Fig. 4 Open-source Archimedean auger powder dispenser assembly [4].*
