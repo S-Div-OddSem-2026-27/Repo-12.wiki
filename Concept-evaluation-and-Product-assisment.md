@@ -1,24 +1,28 @@
-# Concept Evaluation (Pugh Matrix)
+# Concept Evaluation and Product Assessment
 
-Five automated Rangoli dispenser concepts were evaluated against **Design 1** (baseline datum = `0`) using a weighted Pugh scale (`++` = +2, `+` = +1, `0` = 0, `-` = -1, `--` = -2)[cite: 1, 4].
+## Concept Evaluation
 
-| Objective | Weight | D1: Belt + Auger (Datum) | D2: Polar Arm | D3: Vibrating Feeder | D4: CNC + Servo Funnel | D5: Rack & Pinion |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Safety** | **9** | `0` | `+` *(+9)* | `++` *(+18)* | `++` *(+18)* | `+` *(+9)* |
-| **Ease of use** | **7** | `0` | `-` *(-7)* | `+` *(+7)* | `++` *(+14)* | `--` *(-14)* |
-| **Portability** | **5** | `0` | `++` *(+10)* | `-` *(-5)* | `-` *(-5)* | `--` *(-10)* |
-| **Use of standard** | **6** | `0` | `-` *(-6)* | `-` *(-6)* | `+` *(+6)* | `-` *(-6)* |
-| **Cost** | **6** | `0` | `+` *(+6)* | `-` *(-6)* | `--` *(-12)* | `--` *(-12)* |
-| **Score (+)** | — | **0** | **+25** | **+25** | **+38** | **+9** |
-| **Score (-)** | — | **0** | **-13** | **-17** | **-17** | **-42** |
-| **Total Score** | — | **0** | **+12** | **+8** | **+21** | **-33** |
+| Objective | Weight | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Safety | 9 | 0 | + | ++ | ++ | 0 |
+| Ease of Use | 7 | 0 | - | + | ++ | -- |
+| Portability | 5 | 0 | + | - | - | -- |
+| Standard Components | 6 | 0 | - | + | ++ | + |
+| Cost | 6 | 0 | + | - | -- | -- |
+| **Positive Score** |  | **0** | **20** | **31** | **44** | **6** |
+| **Negative Score** |  | **0** | **13** | **11** | **17** | **36** |
+| **Final Score** |  | **0** | **7** | **20** | **27** | **-30** |
 
-### Key Justifications
-* **Safety (9):** **D3** and **D4** (`++`) feature enclosed linear rails and emergency/instant stop buttons[cite: 1, 2, 5]; **D2** and **D5** (`+`) have stop switches but exposed moving arms/gears[cite: 1, 3, 6].
-* **Ease of Use (7):** **D4** (`++`) and **D3** (`+`) offer onboard controllers and automated powder feeding[cite: 1, 2, 5]; **D2** (`-`) and **D5** (`--`) require manual screw/knob flow tuning[cite: 1, 3, 6].
-* **Portability (5):** **D2** (`++`) uses a compact frameless polar base[cite: 1, 3]; **D3** (`-`), **D4** (`-`), and **D5** (`--`) use heavy metal rails and rigid frames[cite: 1, 2, 5, 6].
-* **Standard Parts (6):** **D4** (`+`) uses standard CNC profiles and G-code hardware[cite: 1, 5]; **D2**, **D3**, and **D5** (`-`) need custom turntables, vibrating feeders, or housings[cite: 1, 2, 3, 6].
-* **Cost (6):** **D2** (`+`) uses a single radial arm[cite: 1, 3]; **D3** (`-`), **D4** (`--`), and **D5** (`--`) require expensive linear guides, high-torque steppers, or machined racks[cite: 1, 2, 5, 6].
+## Justification
 
-### Winner: Design 4 (Score: +21)
-**Design 4** is selected because it achieves top ratings (`++`) in the two highest-weighted criteria—**Safety (9)** and **Ease of Use (7)**—via dual instant-stop buttons, precision CNC linear guides, onboard G-code scaling, and a clog-free servo-gated funnel[cite: 1, 5].
+| Concept | Justification |
+|---|---|
+| Concept 1 | Reference design |
+| Concept 2 | Compact and economical, but has complex polar control |
+| Concept 3 | Good safety and accuracy with moderate complexity |
+| Concept 4 | High safety, easy operation and standard CNC components |
+| Concept 5 | Strong construction but heavy, costly and less portable |
+
+## Selected Concept
+
+**Concept 4 is selected because it achieved the highest weighted score of 27 and provides the best balance of safety, ease of use, accuracy, and standard component availability.**
