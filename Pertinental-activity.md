@@ -1,3 +1,6 @@
+# Project Introduction 
+Automated CNC Rangoli Maker using X-Y motion, stepper motors,G-code control, and a servo-based powder dispensing system 
+
 #### Table 1: Information Collected by various sources
 
 | Sl. No. | Components or Parts used | Mechanism / Working Principle (Mechanical) | Mechanism / Working Principle (Electronics) | Identified Links |
